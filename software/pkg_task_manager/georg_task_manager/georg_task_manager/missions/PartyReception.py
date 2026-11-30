@@ -8,7 +8,7 @@ from georg_task_manager.tasks.StopObjectDetection import StopObjectDetection
 from georg_task_manager.tasks.priority import TaskPriority
 from georg_task_manager.tasks.Remember import Remember
 from georg_task_manager.tasks.DescribeScene import DescribeScene
-from georg_task_manager.tasks.FaceFollow import GestureFaceFollow # GestureOfferCloseHand, GestureCloseHand, GestureOpenHand, GestureGreetPerson, GestureLookAt, GestureOfferHand, GesturePointTo
+from georg_task_manager.tasks.FaceFollow import FaceFollow # GestureOfferCloseHand, GestureCloseHand, GestureOpenHand, GestureGreetPerson, GestureLookAt, GestureOfferHand, GesturePointTo
 
 
 
@@ -34,7 +34,7 @@ def get_mission():
         # drive to door when door bell is detected
 
         # start looking at person
-        GestureFaceFollow(),
+        FaceFollow(),
 
         # introduce yourself
         Speak("Hi, my name is Georg."),

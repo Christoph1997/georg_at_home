@@ -34,6 +34,7 @@ ENV REBUILD=1
 
 COPY ./georg_task_manager /ws/georg_task_manager
 COPY ./pib_gestures_action /ws/pib_gestures_action
+COPY ./pib_facefollow_action /ws/pib_facefollow_action
 COPY ./maps /root/georg_maps
 
 RUN rosdep install --from-paths . --ignore-src -r -y && \
@@ -45,6 +46,7 @@ RUN /bin/bash -c "\
     "
 
 RUN chmod +x /ws/install/pib_gestures_action/lib/pib_gestures_action/pib_gestures_*
+RUN chmod +x /ws/install/pib_facefollow_action/lib/pib_facefollow_action/pib_facefollow_*
 
 ENTRYPOINT ["/ros_entrypoint.sh"]
 CMD ["bash"]

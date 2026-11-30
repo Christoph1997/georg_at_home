@@ -1,7 +1,7 @@
 from georg_task_manager.tasks.StartFaceTracking import StartFaceTracking
 from georg_task_manager.tasks.StopFaceTracking import StopFaceTracking
 from georg_task_manager.tasks.priority import TaskPriority
-from georg_task_manager.tasks.FaceFollow import GestureFaceFollow # GestureOfferCloseHand, GestureCloseHand, GestureOpenHand, GestureGreetPerson, GestureLookAt, GestureOfferHand, GesturePointTo
+from georg_task_manager.tasks.FaceFollow import FaceFollow # GestureOfferCloseHand, GestureCloseHand, GestureOpenHand, GestureGreetPerson, GestureLookAt, GestureOfferHand, GesturePointTo
 
 
 
@@ -15,7 +15,7 @@ def get_mission():
 
 
         # start looking at person
-        GestureFaceFollow(),
+        FaceFollow(),
 
        
         # stop vision models

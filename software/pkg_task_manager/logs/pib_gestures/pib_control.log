@@ -1,0 +1,12 @@
+pib_gestures.utils.pib_control - DEBUG - 2026-11-30 15:43:17,116 - setting up pib
+pib_gestures.utils.pib_control - DEBUG - 2026-11-30 15:43:17,116 - setting up pib complete
+pib_gestures.utils.pib_control - DEBUG - 2026-11-30 15:43:17,659 - moving joints: head with angles: [  0.00  -9.59]
+pib_gestures.utils.pib_control - DEBUG - 2026-11-30 15:44:00,030 - setting up pib
+pib_gestures.utils.pib_control - DEBUG - 2026-11-30 15:44:00,030 - setting up pib complete
+pib_gestures.utils.pib_control - DEBUG - 2026-11-30 15:44:00,220 - moving joints: head with angles: [ 26.77  -8.58]
+pib_gestures.utils.pib_control - DEBUG - 2026-11-30 15:51:24,188 - setting up pib
+pib_gestures.utils.pib_control - DEBUG - 2026-11-30 15:51:24,188 - setting up pib complete
+pib_gestures.utils.pib_control - DEBUG - 2026-11-30 15:51:24,487 - moving joints: head with angles: [  0.00  -9.59]
+pib_gestures.utils.pib_control - DEBUG - 2026-11-30 15:56:46,271 - setting up pib
+pib_gestures.utils.pib_control - DEBUG - 2026-11-30 15:56:46,271 - setting up pib complete
+pib_gestures.utils.pib_control - DEBUG - 2026-11-30 15:56:46,573 - moving joints: head with angles: [ 26.77  -8.58]
