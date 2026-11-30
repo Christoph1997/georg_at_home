@@ -10,7 +10,7 @@ class GestureCloseHand(BaseTask):
 
     def __init__(
         self,
-        pib_side: str = "None",
+        pib_side: str = "left",
         priority: TaskPriority = TaskPriority.LOW
     ):
         

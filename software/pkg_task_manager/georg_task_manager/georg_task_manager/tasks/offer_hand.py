@@ -10,8 +10,8 @@ class GestureOfferHand(BaseTask):
 
     def __init__(
         self,
-        pib_side: str = "None",
-        pib_mode: str = "None",
+        pib_side: str = "left",
+        pib_mode: str = "horizontal_hand",
         priority: TaskPriority = TaskPriority.LOW
     ):
         

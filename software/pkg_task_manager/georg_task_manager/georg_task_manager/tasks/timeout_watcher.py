@@ -45,7 +45,7 @@ def as_asyncio_future(rclpy_future, loop=None):
 
 async def wait_for_action_result(action_client, goal_msg, timeout, abort_check=None):
 
-    if not action_client.wait_for_server(timeout_sec=15.0):
+    if not action_client.wait_for_server(timeout_sec=5.0):
         return None
 
     send_goal_future = action_client.send_goal_async(goal_msg)
