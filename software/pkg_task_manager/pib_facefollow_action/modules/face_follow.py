@@ -260,7 +260,7 @@ class FaceFollower(Node):
 
 def parse_args(argv=None) -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    p.add_argument("--gain", type=float, default=0.3,
+    p.add_argument("--gain", type=float, default=0.01,
                    help="fraction of the offset corrected per update (0..1)")
     p.add_argument("--deadband", type=float, default=5.0,
                    help="ignore offsets smaller than this many degrees")
