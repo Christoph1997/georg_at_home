@@ -35,6 +35,7 @@ class GestureGreetPerson(BaseTask):
         goal_msg.input_vector = Vector3(x = self.vx, y = self.vy, z = self.vz)
         goal_msg.pib_side = self.pib_side
         goal_msg.pib_mode = self.pib_mode
+        goal_msg.pib_hand = "none"
 
         state.is_greeting_person = True
 

@@ -14,10 +14,15 @@ def get_mission():
         # start vision models
         #StartFaceTracking(priority=TaskPriority.MID),
 
-        GestureOfferCloseHand(),
+        GestureOfferCloseHand(
+            pib_side = "left",
+            pib_mode = "horizontal_hand",
+            wait_time = 5.0,
+            priority = TaskPriority.LOW
+        ),
 
         # start looking at person
-        FaceFollow(),
+        #FaceFollow(),
 
        
         # stop vision models

@@ -10,10 +10,10 @@ class GestureOfferCloseHand(BaseTask):
 
     def __init__(
         self,
-        pib_side="left",
-        pib_mode="horizontal_hand",
-        wait_time=5.0,
-        priority=TaskPriority.LOW
+        pib_side,
+        pib_mode,
+        wait_time,
+        priority
     ):
         super().__init__("offer_and_close_hand", priority)
 

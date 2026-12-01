@@ -6,7 +6,7 @@ from std_msgs.msg import String
 from geometry_msgs.msg import Vector3
 # import georg_msgs.msg
 
-from rclpy.action import ActionServer, GoalResponse
+from rclpy.action import ActionServer, GoalResponse, CancelResponse
 from rclpy.node import Node
 
 # import your core function here
@@ -25,7 +25,8 @@ class PibGesturesServer(Node):
             PibGesturesInterface,
             'pib_gestures_interface',
             execute_callback = self.execute_callback,
-            goal_callback = self.goal_callback
+            goal_callback = self.goal_callback,
+            cancel_callback = lambda goal_handle: CancelResponse.ACCEPT
         )
         self._goal_running = False
 
@@ -34,6 +35,7 @@ class PibGesturesServer(Node):
     # function executed right after receiving goal but before execution
     def goal_callback(self, goal_handle):
         # goal validation
+        
         try:
             # if only accepting one goal at a time
             if self._goal_running:
@@ -48,7 +50,7 @@ class PibGesturesServer(Node):
             if goal_handle.pib_mode not in pib_gesture_modes[goal_handle.pib_gesture].keys():
                 raise ValueError(f"faulty pib_mode selection: gesture mode <{goal_handle.pib_mode}> does not fit gesture <{goal_handle.pib_gesture}>")
 
-            if goal_handle.pib_hand not in pib_hand.keys():
+            if goal_handle.pib_hand not in pib_hand[goal_handle.pib_gesture].keys():
                 raise ValueError(f"faulty pib_hand selection: hand <{goal_handle.pib_hand}> is not defined")
 
             if not self.parameters_complete(goal_handle):
@@ -58,15 +60,17 @@ class PibGesturesServer(Node):
             self.get_logger().error(f"Goal rejected: {error_message}")
             return GoalResponse.REJECT
 
-        self._goal_running = True
         return GoalResponse.ACCEPT
 
 
     # execution function
     # executed after acccepting goal
     def execute_callback(self, goal_handle):
+        
+        self._goal_running = True
+
         # self.get_logger().info('starting execution')
-                
+        
         # result data types from action/PibGesturesInterface.action
         result = PibGesturesInterface.Result()
 

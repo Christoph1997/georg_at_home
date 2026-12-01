@@ -25,6 +25,8 @@ class GestureOpenHand(BaseTask):
         goal_msg = PibGesturesInterface.Goal()
         goal_msg.pib_gesture = self.mode
         goal_msg.pib_side = self.pib_side
+        goal_msg.pib_mode = "none"
+        goal_msg.pib_hand = "none"
 
         state.is_offering_hand = True
 

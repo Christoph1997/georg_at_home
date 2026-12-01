@@ -29,6 +29,9 @@ class GestureLocateObject(BaseTask):
         goal_msg = PibGesturesInterface.Goal()
         goal_msg.pib_gesture = self.mode
         goal_msg.input_vector = Vector3(x = self.vx, y = self.vy, z = self.vz)
+        goal_msg.pib_side = "none"
+        goal_msg.pib_mode = "none"
+        goal_msg.pib_hand = "none"
 
         state.is_greeting_person = True
 
