@@ -28,7 +28,19 @@ class GestureLookAt(BaseTask):
 
         goal_msg = PibGesturesInterface.Goal()
         goal_msg.pib_gesture = self.mode
-        goal_msg.input_vector = Vector3(x = self.vx, y = self.vy, z = self.vz)
+        
+        goal_msg.has_input_vector = (
+            self.vx is not None
+            and self.vy is not None
+            and self.vz is not None
+        )
+
+        goal_msg.input_vector = Vector3(
+            x = float(self.vx) if self.vx is not None else 0.0,
+            y = float(self.vy) if self.vy is not None else 0.0,
+            z = float(self.vz) if self.vz is not None else 0.0
+        )
+        
         goal_msg.pib_side = "none"
         goal_msg.pib_mode = "none"
         goal_msg.pib_hand = "none"

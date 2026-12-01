@@ -2,8 +2,8 @@ import asyncio
 
 from .base import BaseTask
 from .priority import TaskPriority
-from .offer_hand import GestureOfferHand
-from .close_hand import GestureCloseHand
+from .OfferHand import GestureOfferHand
+from .CloseHand import GestureCloseHand
 
 
 class GestureOfferCloseHand(BaseTask):

@@ -1,4 +1,4 @@
-from georg_task_manager.tasks.greet_person import GestureGreetPerson
+from georg_task_manager.tasks.GreetPerson import GestureGreetPerson
 from georg_task_manager.tasks.priority import TaskPriority
 
 
