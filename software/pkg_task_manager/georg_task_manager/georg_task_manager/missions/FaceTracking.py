@@ -3,7 +3,11 @@ from georg_task_manager.tasks.StopFaceTracking import StopFaceTracking
 from georg_task_manager.tasks.priority import TaskPriority
 from georg_task_manager.tasks.FaceFollow import FaceFollow#, GestureOfferCloseHand, GestureCloseHand, GestureOpenHand, GestureGreetPerson, GestureLookAt, GestureOfferHand, GesturePointTo
 from georg_task_manager.tasks.GestureOfferCloseHand import GestureOfferCloseHand
-
+from georg_task_manager.tasks.GreetPerson import GestureGreetPerson
+from georg_task_manager.tasks.GoRest import GestureGoRest
+from georg_task_manager.tasks.LookAt import GestureLookAt
+from georg_task_manager.tasks.OfferHand import GestureOfferHand
+from georg_task_manager.tasks.OpenHand import GestureOpenHand
 
 
 def get_mission():
@@ -14,12 +18,51 @@ def get_mission():
         # start vision models
         #StartFaceTracking(priority=TaskPriority.MID),
 
+        GestureGreetPerson(
+            vx = 1000,
+            vy = 0,
+            vz = 0,
+            pib_side = "right",
+            pib_mode = "wave",
+            priority = TaskPriority.LOW
+        ),
+
+        GestureLookAt(
+            vx = 1000,
+            vy = 0,
+            vz = -500
+        ),
+
+        GestureGoRest(
+            pib_mode = "arms_down",
+            priority = TaskPriority.LOW
+        ),
+
         GestureOfferCloseHand(
             pib_side = "left",
             pib_mode = "horizontal_hand",
             wait_time = 5.0,
             priority = TaskPriority.LOW
         ),
+
+        GestureOfferHand(
+            pib_side = "left",
+            pib_mode = "vertical_hand",
+            priority = TaskPriority.LOW
+        ),
+
+        GestureOpenHand(
+            pib_side = "left",
+            priority = TaskPriority.LOW
+        ),
+
+        GestureGoRest(
+            pib_mode = "arms_down",
+            priority = TaskPriority.LOW
+        ),
+
+
+
 
         # start looking at person
         #FaceFollow(),
