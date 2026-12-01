@@ -148,7 +148,7 @@ install_completion() {
   if grep -q "projectctl-completion.bash" "$HOME/.bashrc" ; then
       log_warn "Completion is already installed in bashrc. Skipping"
   else
-      echo -e "\n# setup autocomplete for georg_at_home project control script\nsource $SCRIPT_DIR/packages/projectctl-completion.bash" >> "$HOME/.bashrc"
+      echo -e "\n# setup autocomplete for georg_at_home project control script\nsource $SCRIPT_DIR/system-files/projectctl-completion.bash" >> "$HOME/.bashrc"
       log_ok "Completion installed to $HOME/.bashrc. Run \`source $HOME/.bashrc\` or open a new terminal to apply"
   fi
 }
