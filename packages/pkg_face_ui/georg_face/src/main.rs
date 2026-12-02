@@ -2,6 +2,7 @@ mod app_state;
 mod confirm_ui;
 mod emotion;
 mod face;
+mod gaze;
 mod help_ui;
 mod pointer;
 mod screen;

@@ -26,12 +26,8 @@ pub const EMOTION_TOPIC: &str = "/face/emotion";
 pub const CONFIRM_ACTION: &str = "/face/confirm";
 /// Action: show the keyboard and return the typed text.
 pub const ASK_TEXT_ACTION: &str = "/face/ask_text";
-/// Topic with the position of the person to follow (`std_msgs/Float32MultiArray`).
-/// `x`: -1 = left edge of the camera image, +1 = right edge.
-/// `y`: -1 = bottom edge, +1 = top edge.
-/// `z` is ignored: x and y are positions in the camera image, so a taller or
-/// closer person already appears higher in the image (y). In a camera frame z
-/// would be the distance, which a flat display cannot show.
+/// Topic with the face position to follow (`std_msgs/Float32MultiArray`):
+/// `[x, y, z]` in mm in the camera frame. Converted to a gaze in `gaze.rs`.
 pub const GAZE_TOPIC: &str = "/face_center";
 
 // Values of `Confirm.action` result.answer.
@@ -103,9 +99,13 @@ pub fn run(state: AppState) -> Result<(), Box<dyn std::error::Error>> {
     })?;
 
     // Gaze topic: the eyes follow the person at this position.
+    // Messages with fewer than 2 values are ignored (indexing them would panic
+    // and stop every ROS handler in this pool).
     spawner.spawn_local(async move {
         while let Some(p) = gaze_sub.next().await {
-            crate::face::set_gaze(p.data[0], p.data[1]);
+            if let Some((x, y)) = crate::gaze::from_face_center(&p.data) {
+                crate::face::set_gaze(x, y);
+            }
         }
     })?;
 
