@@ -719,3 +719,333 @@ pib_gestures.core - INFO - 2026-12-02 06:18:56,018 - publishing joint angles
 pib_gestures.core - INFO - 2026-12-02 06:18:56,239 - finished
 
  
+pib_gestures.core - INFO - 2026-12-02 13:24:54,650 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 13:24:54,650 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 13:24:55,302 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:24:55,359 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 13:24:55,359 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 13:24:55,613 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:26:13,947 - started, running gesture choosing logic
+pib_gestures.core - INFO - 2026-12-02 13:26:13,948 - gesture configuration set, calculating arm vector
+pib_gestures.core - INFO - 2026-12-02 13:26:13,948 - arm vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-02 13:26:13,949 - joint angle calculation finished, checking joint angle and distance limits
+pib_gestures.core - INFO - 2026-12-02 13:26:13,949 - confirmed arm angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-02 13:26:13,949 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-02 13:26:13,949 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 13:26:18,787 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:26:18,872 - started, calculating head vector
+pib_gestures.core - INFO - 2026-12-02 13:26:18,873 - head vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-02 13:26:18,873 - Confirmed head angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-02 13:26:18,873 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-02 13:26:19,091 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:26:19,177 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 13:26:19,177 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 13:26:19,482 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:26:19,583 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 13:26:19,583 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 13:26:19,744 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:27:01,272 - started, calculating head vector
+pib_gestures.core - INFO - 2026-12-02 13:27:01,272 - head vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-02 13:27:01,273 - Confirmed head angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-02 13:27:01,273 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-02 13:27:01,519 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:27:01,577 - started, running gesture choosing logic
+pib_gestures.core - INFO - 2026-12-02 13:27:01,577 - gesture configuration set, calculating arm vector
+pib_gestures.core - INFO - 2026-12-02 13:27:01,578 - arm vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-02 13:27:01,578 - joint angle calculation finished, checking joint angle and distance limits
+pib_gestures.core - INFO - 2026-12-02 13:27:01,578 - confirmed arm angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-02 13:27:01,578 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-02 13:27:01,578 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 13:27:05,647 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:27:05,695 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 13:27:05,695 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 13:27:05,922 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:27:06,000 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 13:27:06,000 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 13:27:06,247 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:27:40,167 - started, calculating head vector
+pib_gestures.core - INFO - 2026-12-02 13:27:40,168 - head vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-02 13:27:40,168 - Confirmed head angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-02 13:27:40,168 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-02 13:27:40,549 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:27:40,572 - started, running gesture choosing logic
+pib_gestures.core - INFO - 2026-12-02 13:27:40,572 - gesture configuration set, calculating arm vector
+pib_gestures.core - INFO - 2026-12-02 13:27:40,573 - arm vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-02 13:27:40,573 - joint angle calculation finished, checking joint angle and distance limits
+pib_gestures.core - INFO - 2026-12-02 13:27:40,573 - confirmed arm angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-02 13:27:40,573 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-02 13:27:40,573 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 13:27:44,461 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:27:44,500 - started, getting arm joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 13:27:44,500 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 13:27:45,207 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:27:45,308 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 13:27:45,308 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 13:27:45,548 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:27:45,614 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 13:27:45,614 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 13:27:45,869 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:28:37,519 - started, calculating head vector
+pib_gestures.core - INFO - 2026-12-02 13:28:37,520 - head vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-02 13:28:37,520 - Confirmed head angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-02 13:28:37,520 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-02 13:28:37,748 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:28:37,826 - started, running gesture choosing logic
+pib_gestures.core - INFO - 2026-12-02 13:28:37,826 - gesture configuration set, calculating arm vector
+pib_gestures.core - INFO - 2026-12-02 13:28:37,827 - arm vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-02 13:28:37,827 - joint angle calculation finished, checking joint angle and distance limits
+pib_gestures.core - INFO - 2026-12-02 13:28:37,827 - confirmed arm angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-02 13:28:37,827 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-02 13:28:37,827 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 13:28:41,437 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:28:41,443 - started, calculating head vector
+pib_gestures.core - INFO - 2026-12-02 13:28:41,443 - head vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-02 13:28:41,444 - Confirmed head angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-02 13:28:41,444 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-02 13:28:41,747 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:28:41,847 - started, getting arm joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 13:28:41,847 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 13:28:42,667 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:28:42,760 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 13:28:42,761 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 13:28:42,941 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:28:42,964 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 13:28:42,964 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 13:28:43,281 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:29:41,025 - started, calculating head vector
+pib_gestures.core - INFO - 2026-12-02 13:29:41,026 - head vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-02 13:29:41,026 - Confirmed head angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-02 13:29:41,026 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-02 13:29:41,265 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:29:41,329 - started, running gesture choosing logic
+pib_gestures.core - INFO - 2026-12-02 13:29:41,329 - gesture configuration set, calculating arm vector
+pib_gestures.core - INFO - 2026-12-02 13:29:41,330 - arm vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-02 13:29:41,330 - joint angle calculation finished, checking joint angle and distance limits
+pib_gestures.core - INFO - 2026-12-02 13:29:41,330 - confirmed arm angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-02 13:29:41,330 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-02 13:29:41,330 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 13:29:45,336 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:29:45,345 - started, calculating head vector
+pib_gestures.core - INFO - 2026-12-02 13:29:45,345 - head vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-02 13:29:45,346 - Confirmed head angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-02 13:29:45,346 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-02 13:29:45,748 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:29:45,853 - started, getting arm joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 13:29:45,853 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 13:29:46,471 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:29:46,560 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 13:29:46,560 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 13:29:46,743 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:29:46,764 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 13:29:46,764 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 13:29:47,016 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:31:08,118 - started, calculating head vector
+pib_gestures.core - INFO - 2026-12-02 13:31:08,120 - head vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-02 13:31:08,120 - Confirmed head angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-02 13:31:08,120 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-02 13:31:08,475 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:31:08,524 - started, running gesture choosing logic
+pib_gestures.core - INFO - 2026-12-02 13:31:08,525 - gesture configuration set, calculating arm vector
+pib_gestures.core - INFO - 2026-12-02 13:31:08,525 - arm vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-02 13:31:08,525 - joint angle calculation finished, checking joint angle and distance limits
+pib_gestures.core - INFO - 2026-12-02 13:31:08,525 - confirmed arm angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-02 13:31:08,525 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-02 13:31:08,525 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 13:31:12,487 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:31:12,547 - started, calculating head vector
+pib_gestures.core - INFO - 2026-12-02 13:31:12,548 - head vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-02 13:31:12,548 - Confirmed head angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-02 13:31:12,548 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-02 13:31:12,749 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:31:12,754 - started, getting arm joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 13:31:12,754 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 13:31:13,471 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:31:13,564 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 13:31:13,564 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 13:31:13,835 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 13:31:13,873 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 13:31:13,873 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 13:31:14,190 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 15:14:25,595 - started, calculating head vector
+pib_gestures.core - INFO - 2026-12-02 15:14:25,595 - head vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-02 15:14:25,595 - Confirmed head angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-02 15:14:25,595 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-02 15:14:25,862 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 15:14:25,900 - started, running gesture choosing logic
+pib_gestures.core - INFO - 2026-12-02 15:14:25,900 - gesture configuration set, calculating arm vector
+pib_gestures.core - INFO - 2026-12-02 15:14:25,900 - arm vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-02 15:14:25,901 - joint angle calculation finished, checking joint angle and distance limits
+pib_gestures.core - INFO - 2026-12-02 15:14:25,901 - confirmed arm angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-02 15:14:25,901 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-02 15:14:25,901 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 15:14:30,326 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 15:14:30,420 - started, calculating head vector
+pib_gestures.core - INFO - 2026-12-02 15:14:30,420 - head vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-02 15:14:30,420 - Confirmed head angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-02 15:14:30,420 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-02 15:14:30,594 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 15:14:30,626 - started, getting arm joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 15:14:30,626 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 15:14:31,572 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 15:14:31,635 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 15:14:31,635 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 15:14:31,978 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 15:14:32,043 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 15:14:32,043 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 15:14:32,375 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 15:25:18,013 - started, calculating head vector
+pib_gestures.core - INFO - 2026-12-02 15:25:18,013 - head vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-02 15:25:18,014 - Confirmed head angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-02 15:25:18,014 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-02 15:25:18,274 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 15:25:18,318 - started, running gesture choosing logic
+pib_gestures.core - INFO - 2026-12-02 15:25:18,319 - gesture configuration set, calculating arm vector
+pib_gestures.core - INFO - 2026-12-02 15:25:18,319 - arm vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-02 15:25:18,319 - joint angle calculation finished, checking joint angle and distance limits
+pib_gestures.core - INFO - 2026-12-02 15:25:18,319 - confirmed arm angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-02 15:25:18,319 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-02 15:25:18,319 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 15:25:22,734 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 15:25:22,837 - started, calculating head vector
+pib_gestures.core - INFO - 2026-12-02 15:25:22,837 - head vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-02 15:25:22,837 - Confirmed head angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-02 15:25:22,837 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-02 15:25:23,003 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 15:25:23,041 - started, getting arm joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 15:25:23,041 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 15:25:23,813 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 15:25:23,849 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 15:25:23,849 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 15:25:24,176 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 15:25:24,256 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 15:25:24,257 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 15:25:24,695 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 15:31:23,556 - started, calculating head vector
+pib_gestures.core - INFO - 2026-12-02 15:31:23,556 - head vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-02 15:31:23,556 - Confirmed head angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-02 15:31:23,557 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-02 15:31:23,813 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 15:31:23,860 - started, running gesture choosing logic
+pib_gestures.core - INFO - 2026-12-02 15:31:23,860 - gesture configuration set, calculating arm vector
+pib_gestures.core - INFO - 2026-12-02 15:31:23,861 - arm vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-02 15:31:23,861 - joint angle calculation finished, checking joint angle and distance limits
+pib_gestures.core - INFO - 2026-12-02 15:31:23,861 - confirmed arm angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-02 15:31:23,861 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-02 15:31:23,861 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 15:31:28,225 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 15:31:28,288 - started, calculating head vector
+pib_gestures.core - INFO - 2026-12-02 15:31:28,289 - head vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-02 15:31:28,289 - Confirmed head angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-02 15:31:28,289 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-02 15:31:28,657 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 15:31:28,693 - started, getting arm joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 15:31:28,694 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 15:31:29,354 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 15:31:29,399 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 15:31:29,399 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 15:31:29,690 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 15:31:29,708 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 15:31:29,708 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 15:31:30,015 - finished
+
+ 

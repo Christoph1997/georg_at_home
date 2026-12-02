@@ -197,3 +197,154 @@ pib_gestures.utils.pib_control - DEBUG - 2026-12-02 06:18:49,574 - moving joints
 pib_gestures.utils.pib_control - DEBUG - 2026-12-02 06:18:49,933 - moving joints: left_hand with angles: [-90.00 -90.00 -90.00 -90.00  45.00 -90.00]
 pib_gestures.utils.pib_control - DEBUG - 2026-12-02 06:18:55,975 - moving joints: left_hand with angles: [ 90.00  90.00  90.00  90.00  90.00  90.00]
 pib_gestures.utils.pib_control - DEBUG - 2026-12-02 06:18:56,239 - moving joints: left_hand with angles: [-90.00 -90.00 -90.00 -90.00  45.00 -90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:24:55,302 - moving joints: left_hand with angles: [ 90.00  90.00  90.00  90.00  90.00  90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:24:55,613 - moving joints: left_hand with angles: [-90.00 -90.00 -90.00 -90.00  45.00 -90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:26:14,391 - moving joints: right_hand with angles: [-90.00 -90.00 -90.00 -90.00  45.00 -90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:26:14,716 - moving joints: right_arm with angles: [  0.00  12.68   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:26:15,737 - moving joints: right_arm with angles: [  0.00  12.68   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:26:16,363 - moving joints: right_arm with angles: [  0.00  12.68   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:26:17,042 - moving joints: right_arm with angles: [  0.00  12.68   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:26:17,589 - moving joints: right_arm with angles: [  0.00  12.68   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:26:18,187 - moving joints: right_arm with angles: [  0.00  12.68   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:26:18,787 - moving joints: right_arm with angles: [  0.00  12.68   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:26:18,873 - setting up pib
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:26:18,873 - setting up pib complete
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:26:19,091 - moving joints: head with angles: [ 11.41 -24.81]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:26:19,481 - moving joints: left_hand with angles: [ 90.00  90.00  90.00  90.00  90.00  90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:26:19,743 - moving joints: left_hand with angles: [-90.00 -90.00 -90.00 -90.00  45.00 -90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:01,273 - setting up pib
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:01,273 - setting up pib complete
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:01,519 - moving joints: head with angles: [ 11.41 -19.97]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:01,788 - moving joints: right_hand with angles: [-90.00 -90.00 -90.00 -90.00  45.00 -90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:02,206 - moving joints: right_arm with angles: [  0.00  12.68   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:02,745 - moving joints: right_arm with angles: [  0.00  12.68   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:03,325 - moving joints: right_arm with angles: [  0.00  12.68   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:03,930 - moving joints: right_arm with angles: [  0.00  12.68   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:04,597 - moving joints: right_arm with angles: [  0.00  12.68   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:05,093 - moving joints: right_arm with angles: [  0.00  12.68   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:05,647 - moving joints: right_arm with angles: [  0.00  12.68   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:05,922 - moving joints: left_hand with angles: [ 90.00  90.00  90.00  90.00  90.00  90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:06,247 - moving joints: left_hand with angles: [-90.00 -90.00 -90.00 -90.00  45.00 -90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:40,168 - setting up pib
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:40,168 - setting up pib complete
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:40,549 - moving joints: head with angles: [ 11.41 -19.97]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:40,818 - moving joints: right_hand with angles: [-90.00 -90.00 -90.00 -90.00  45.00 -90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:41,135 - moving joints: right_arm with angles: [  0.00  12.68   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:41,671 - moving joints: right_arm with angles: [  0.00  12.68   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:42,253 - moving joints: right_arm with angles: [  0.00  12.68   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:42,822 - moving joints: right_arm with angles: [  0.00  12.68   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:43,420 - moving joints: right_arm with angles: [  0.00  12.68   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:43,891 - moving joints: right_arm with angles: [  0.00  12.68   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:44,461 - moving joints: right_arm with angles: [  0.00  12.68   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:44,838 - moving joints: left_arm with angles: [-90.00  90.00   0.00 -35.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:45,206 - moving joints: right_arm with angles: [-90.00  90.00   0.00 -35.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:45,548 - moving joints: left_hand with angles: [ 90.00  90.00  90.00  90.00  90.00  90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:27:45,869 - moving joints: left_hand with angles: [-90.00 -90.00 -90.00 -90.00  45.00 -90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:28:37,520 - setting up pib
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:28:37,520 - setting up pib complete
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:28:37,748 - moving joints: head with angles: [ 11.41 -19.97]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:28:38,027 - moving joints: right_hand with angles: [-90.00 -90.00 -90.00 -90.00  45.00 -90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:28:38,455 - moving joints: right_arm with angles: [-10.43  23.03   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:28:39,002 - moving joints: right_arm with angles: [-10.43  23.03   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:28:39,540 - moving joints: right_arm with angles: [-10.43  23.03   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:28:39,992 - moving joints: right_arm with angles: [-10.43  23.03   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:28:40,490 - moving joints: right_arm with angles: [-10.43  23.03   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:28:40,936 - moving joints: right_arm with angles: [-10.43  23.03   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:28:41,437 - moving joints: right_arm with angles: [-10.43  23.03   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:28:41,444 - setting up pib
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:28:41,444 - setting up pib complete
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:28:41,747 - moving joints: head with angles: [  0.00  -1.01]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:28:42,165 - moving joints: left_arm with angles: [-90.00  90.00   0.00 -35.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:28:42,666 - moving joints: right_arm with angles: [-90.00  90.00   0.00 -35.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:28:42,941 - moving joints: left_hand with angles: [ 90.00  90.00  90.00  90.00  90.00  90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:28:43,280 - moving joints: left_hand with angles: [-90.00 -90.00 -90.00 -90.00  45.00 -90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:29:41,026 - setting up pib
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:29:41,026 - setting up pib complete
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:29:41,265 - moving joints: head with angles: [ 11.41 -19.97]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:29:41,559 - moving joints: right_hand with angles: [-90.00 -90.00 -90.00 -90.00  45.00 -90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:29:41,876 - moving joints: right_arm with angles: [-10.43  23.03   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:29:42,568 - moving joints: right_arm with angles: [-10.43  23.03   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:29:43,106 - moving joints: right_arm with angles: [-10.43  23.03   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:29:43,600 - moving joints: right_arm with angles: [-10.43  23.03   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:29:44,314 - moving joints: right_arm with angles: [-10.43  23.03   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:29:44,796 - moving joints: right_arm with angles: [-10.43  23.03   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:29:45,336 - moving joints: right_arm with angles: [-10.43  23.03   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:29:45,346 - setting up pib
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:29:45,346 - setting up pib complete
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:29:45,748 - moving joints: head with angles: [  0.00  -1.01]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:29:46,073 - moving joints: left_arm with angles: [-90.00  90.00   0.00 -35.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:29:46,471 - moving joints: right_arm with angles: [-90.00  90.00   0.00 -35.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:29:46,743 - moving joints: left_hand with angles: [ 90.00  90.00  90.00  90.00  90.00  90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:29:47,016 - moving joints: left_hand with angles: [-90.00 -90.00 -90.00 -90.00  45.00 -90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:31:08,120 - setting up pib
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:31:08,120 - setting up pib complete
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:31:08,475 - moving joints: head with angles: [ 11.41 -19.97]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:31:08,751 - moving joints: right_hand with angles: [-90.00 -90.00 -90.00 -90.00  45.00 -90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:31:09,071 - moving joints: right_arm with angles: [-10.43  23.03   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:31:09,843 - moving joints: right_arm with angles: [-10.43  23.03   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:31:10,318 - moving joints: right_arm with angles: [-10.43  23.03   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:31:10,844 - moving joints: right_arm with angles: [-10.43  23.03   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:31:11,341 - moving joints: right_arm with angles: [-10.43  23.03   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:31:11,920 - moving joints: right_arm with angles: [-10.43  23.03   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:31:12,487 - moving joints: right_arm with angles: [-10.43  23.03   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:31:12,548 - setting up pib
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:31:12,548 - setting up pib complete
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:31:12,749 - moving joints: head with angles: [  0.00  -1.01]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:31:13,076 - moving joints: left_arm with angles: [-90.00  90.00   0.00 -35.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:31:13,471 - moving joints: right_arm with angles: [-90.00  90.00   0.00 -35.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:31:13,835 - moving joints: left_hand with angles: [ 90.00  90.00  90.00  90.00  90.00  90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 13:31:14,190 - moving joints: left_hand with angles: [-90.00 -90.00 -90.00 -90.00  45.00 -90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:14:25,595 - setting up pib
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:14:25,595 - setting up pib complete
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:14:25,862 - moving joints: head with angles: [ 11.41 -19.97]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:14:26,120 - moving joints: right_hand with angles: [-90.00 -90.00 -90.00 -90.00  45.00 -90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:14:26,494 - moving joints: right_arm with angles: [-10.43  23.03   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:14:27,288 - moving joints: right_arm with angles: [-10.43  23.03   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:14:27,984 - moving joints: right_arm with angles: [-10.43  23.03   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:14:28,613 - moving joints: right_arm with angles: [-10.43  23.03   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:14:29,204 - moving joints: right_arm with angles: [-10.43  23.03   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:14:29,730 - moving joints: right_arm with angles: [-10.43  23.03   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:14:30,326 - moving joints: right_arm with angles: [-10.43  23.03   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:14:30,420 - setting up pib
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:14:30,420 - setting up pib complete
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:14:30,593 - moving joints: head with angles: [  0.00  -1.01]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:14:31,038 - moving joints: left_arm with angles: [-90.00  90.00   0.00 -35.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:14:31,572 - moving joints: right_arm with angles: [-90.00  90.00   0.00 -35.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:14:31,978 - moving joints: left_hand with angles: [ 90.00  90.00  90.00  90.00  90.00  90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:14:32,375 - moving joints: left_hand with angles: [-90.00 -90.00 -90.00 -90.00  45.00 -90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:25:18,014 - setting up pib
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:25:18,014 - setting up pib complete
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:25:18,274 - moving joints: head with angles: [ 11.41 -19.97]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:25:18,567 - moving joints: right_hand with angles: [-90.00 -90.00 -90.00 -90.00  45.00 -90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:25:18,892 - moving joints: right_arm with angles: [-10.43  23.03   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:25:19,631 - moving joints: right_arm with angles: [-10.43  23.03   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:25:20,351 - moving joints: right_arm with angles: [-10.43  23.03   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:25:20,950 - moving joints: right_arm with angles: [-10.43  23.03   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:25:21,622 - moving joints: right_arm with angles: [-10.43  23.03   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:25:22,119 - moving joints: right_arm with angles: [-10.43  23.03   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:25:22,734 - moving joints: right_arm with angles: [-10.43  23.03   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:25:22,837 - setting up pib
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:25:22,837 - setting up pib complete
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:25:23,003 - moving joints: head with angles: [  0.00  -1.01]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:25:23,391 - moving joints: left_arm with angles: [-90.00  90.00   0.00 -35.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:25:23,813 - moving joints: right_arm with angles: [-90.00  90.00   0.00 -35.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:25:24,176 - moving joints: left_hand with angles: [ 90.00  90.00  90.00  90.00  90.00  90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:25:24,695 - moving joints: left_hand with angles: [-90.00 -90.00 -90.00 -90.00  45.00 -90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:31:23,557 - setting up pib
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:31:23,557 - setting up pib complete
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:31:23,813 - moving joints: head with angles: [ 11.41 -19.97]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:31:24,078 - moving joints: right_hand with angles: [-90.00 -90.00 -90.00 -90.00  45.00 -90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:31:24,503 - moving joints: right_arm with angles: [-10.43  23.03   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:31:25,200 - moving joints: right_arm with angles: [-10.43  23.03   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:31:25,968 - moving joints: right_arm with angles: [-10.43  23.03   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:31:26,574 - moving joints: right_arm with angles: [-10.43  23.03   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:31:27,155 - moving joints: right_arm with angles: [-10.43  23.03   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:31:27,684 - moving joints: right_arm with angles: [-10.43  23.03   0.00  45.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:31:28,225 - moving joints: right_arm with angles: [-10.43  23.03   0.00  25.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:31:28,289 - setting up pib
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:31:28,289 - setting up pib complete
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:31:28,657 - moving joints: head with angles: [  0.00  -1.01]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:31:28,974 - moving joints: left_arm with angles: [-90.00  90.00   0.00 -35.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:31:29,354 - moving joints: right_arm with angles: [-90.00  90.00   0.00 -35.00   0.00   0.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:31:29,690 - moving joints: left_hand with angles: [ 90.00  90.00  90.00  90.00  90.00  90.00]
+pib_gestures.utils.pib_control - DEBUG - 2026-12-02 15:31:30,015 - moving joints: left_hand with angles: [-90.00 -90.00 -90.00 -90.00  45.00 -90.00]
