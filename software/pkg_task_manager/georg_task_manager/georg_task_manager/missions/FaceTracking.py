@@ -8,6 +8,7 @@ from georg_task_manager.tasks.GoRest import GestureGoRest
 from georg_task_manager.tasks.LookAt import GestureLookAt
 from georg_task_manager.tasks.OfferHand import GestureOfferHand
 from georg_task_manager.tasks.OpenHand import GestureOpenHand
+from georg_task_manager.tasks.CloseHand import GestureCloseHand
 
 
 def get_mission():
@@ -15,39 +16,46 @@ def get_mission():
 
     return [
 
+        # This mission is somehow started automatically right after building and upping the pkg_task_manager container
+
         # start vision models
         #StartFaceTracking(priority=TaskPriority.MID),
 
-        GestureGreetPerson(
-            vx = 1000,
-            vy = 0,
-            vz = 0,
-            pib_side = "right",
-            pib_mode = "wave",
-            priority = TaskPriority.LOW
-        ),
+        #GestureGreetPerson(
+        #    vx = 1000,
+        #    vy = 0,
+        #    vz = 0,
+        #    pib_side = "right",
+        #    pib_mode = "wave",
+        #    priority = TaskPriority.LOW
+        #),
 
-        GestureLookAt(
-            vx = 1000,
-            vy = 0,
-            vz = -500
-        ),
+        #GestureLookAt(
+        #    vx = 1000,
+        #    vy = 0,
+        #    vz = -500
+        #),
 
-        GestureGoRest(
-            pib_mode = "arms_down",
-            priority = TaskPriority.LOW
-        ),
+        #GestureGoRest(
+        #    pib_mode = "arms_down",
+        #    priority = TaskPriority.LOW
+        #),
 
-        GestureOfferCloseHand(
+        #GestureOfferCloseHand(
+        #    pib_side = "left",
+        #    pib_mode = "horizontal_hand",
+        #    wait_time = 5.0,
+        #    priority = TaskPriority.LOW
+        #),
+
+        #GestureOfferHand(
+        #    pib_side = "left",
+        #    pib_mode = "vertical_hand",
+        #    priority = TaskPriority.LOW
+        #),
+
+        GestureCloseHand(
             pib_side = "left",
-            pib_mode = "horizontal_hand",
-            wait_time = 5.0,
-            priority = TaskPriority.LOW
-        ),
-
-        GestureOfferHand(
-            pib_side = "left",
-            pib_mode = "vertical_hand",
             priority = TaskPriority.LOW
         ),
 
@@ -56,10 +64,10 @@ def get_mission():
             priority = TaskPriority.LOW
         ),
 
-        GestureGoRest(
-            pib_mode = "arms_down",
-            priority = TaskPriority.LOW
-        ),
+        #GestureGoRest(
+        #    pib_mode = "arms_down",
+        #    priority = TaskPriority.LOW
+        #),
 
 
 
