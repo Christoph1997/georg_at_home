@@ -86,9 +86,10 @@ impl Default for EyeAnimation {
 /// 70/100 units = 56/80 px. Upper limits before the eyes leave the screen:
 /// x: 640 - 289 - 161 = 190, y: 375 - 235 = 140.
 const GAZE_MAX: Vec2 = Vec2::new(150.0, 130.0);
-/// Smoothing speed (1/s) of the eyes following the target.
-const GAZE_SPEED: f32 = 10.0;
-/// Without a new coordinate for this long the eyes go back to idle drifting.
+/// Time constant T (s) of the PT1 filter smoothing the eye movement.
+/// After T the eyes covered 63 % of the way, after 3·T ~95 %. Smaller = faster.
+const GAZE_TIME_CONSTANT: f32 = 0.1;
+/// Without a new face position for this long the eyes go back to idle drifting.
 const GAZE_TIMEOUT: f32 = 2.0;
 
 /// Latest person position (normalized -1..1) and when it arrived.
@@ -98,7 +99,6 @@ static GAZE_TARGET: Mutex<Option<(Vec2, Instant)>> = Mutex::new(None);
 /// Report the position of the person to follow.
 /// `x`: -1 = left edge of the camera image, +1 = right edge.
 /// `y`: -1 = bottom edge, +1 = top edge. Values are clamped to that range.
-#[allow(dead_code)] // only used by the ROS 2 thread on Linux and the mouse elsewhere
 pub fn set_gaze(x: f32, y: f32) {
     let pos = Vec2::new(x, y).clamp(Vec2::splat(-1.0), Vec2::splat(1.0));
     *GAZE_TARGET.lock().unwrap() = Some((pos, Instant::now()));
@@ -288,7 +288,8 @@ fn animate_eyes(
         Some(pos) => pos * GAZE_MAX,
         None => Vec2::new((t * 0.7).sin() * 12.0, (t * 0.5).cos() * 6.0),
     };
-    let kg = 1.0 - (-GAZE_SPEED * dt).exp();
+    // PT1 filter, independent of the frame rate.
+    let kg = 1.0 - (-dt / GAZE_TIME_CONSTANT).exp();
     anim.gaze = anim.gaze.lerp(wanted, kg);
     let gaze = anim.gaze;
 

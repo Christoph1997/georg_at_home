@@ -34,14 +34,21 @@ const FLIP_X: f32 = -1.0;
 const FLIP_Y: f32 = 1.0;
 
 /// Converts a `/face_center` message into a gaze direction, using the variant selected by
-/// [`USE_DISTANCE`]. Returns `None` if the message has fewer than 2 values.
-#[allow(dead_code)] // only called by the ROS 2 thread on Linux
+/// [`USE_DISTANCE`]. Returns `None` for too few values or "no face" (`[0, 0, 0]`).
 pub fn from_face_center(data: &[f32]) -> Option<(f32, f32)> {
+    if is_no_face(data) {
+        return None; // keep the last target, no jump to the centre
+    }
     if USE_DISTANCE {
         with_distance(data)
     } else {
         without_distance(data)
     }
+}
+
+/// The publisher sends `[0, 0, 0]` when the face is lost for a moment.
+fn is_no_face(data: &[f32]) -> bool {
+    data.iter().all(|v| *v == 0.0)
 }
 
 /// Variant A: real angle to the face from the measured distance `z`.
@@ -50,7 +57,6 @@ pub fn from_face_center(data: &[f32]) -> Option<(f32, f32)> {
 /// eye movement than one 200 mm to the side at 3 m (~4°).
 /// The 100 mm camera offset also gets its correct angle (bigger effect up close).
 /// Falls back to [`ASSUMED_DISTANCE_MM`] if `z` is missing or not positive.
-#[allow(dead_code)]
 pub fn with_distance(data: &[f32]) -> Option<(f32, f32)> {
     let [x, y, ..] = *data else { return None };
     let z = data
@@ -65,17 +71,15 @@ pub fn with_distance(data: &[f32]) -> Option<(f32, f32)> {
 ///
 /// Only correct when the person stands at about that distance. Closer people get too small
 /// an eye movement, people further away too large a one (the eyes then look past them).
-#[allow(dead_code)]
 pub fn without_distance(data: &[f32]) -> Option<(f32, f32)> {
     let [x, y, ..] = *data else { return None };
     Some(to_gaze(x, y, ASSUMED_DISTANCE_MM))
 }
 
 /// Position in the camera frame (mm) -> angle seen from the eyes -> normalized gaze.
-#[allow(dead_code)]
 fn to_gaze(x: f32, y: f32, z: f32) -> (f32, f32) {
     // shift from the camera to the eyes: the camera sits below the eyes, so the
-    // face appears 10 mm lower when seen from the eyes
+    // face appears lower by the offset when seen from the eyes
     let x = x + CAMERA_OFFSET_X_MM;
     let y = y + CAMERA_OFFSET_Y_MM;
 
@@ -105,9 +109,16 @@ mod tests {
 
     #[test]
     fn face_in_front_of_eyes_looks_straight() {
-        // face exactly at eye height: 10 mm above the camera
-        let (gx, gy) = with_distance(&[0.0, 10.0, 800.0]).unwrap();
+        // face exactly at eye height, i.e. the camera offset above the camera
+        let (gx, gy) = with_distance(&[0.0, -CAMERA_OFFSET_Y_MM, 800.0]).unwrap();
         assert!(close(gx, 0.0) && close(gy, 0.0));
+    }
+
+    #[test]
+    fn lost_face_is_ignored() {
+        assert_eq!(from_face_center(&[0.0, 0.0, 0.0]), None);
+        // a real face straight in front of the camera is still a target
+        assert!(from_face_center(&[0.0, 0.0, 1000.0]).is_some());
     }
 
     #[test]

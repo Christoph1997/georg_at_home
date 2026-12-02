@@ -66,7 +66,6 @@ impl AppState {
     }
 
     /// Take all pending confirmation answers (called by the ROS 2 thread).
-    #[allow(dead_code)] // only used on Linux, where ROS 2 is available
     pub fn take_confirm_results(&self) -> Vec<ConfirmResult> {
         std::mem::take(&mut self.inner.lock().unwrap().confirm_results)
     }
@@ -81,7 +80,6 @@ impl AppState {
 
     /// Back to the eyes, e.g. when the task manager cancels its goal.
     /// Results the UI reported in the meantime are dropped.
-    #[allow(dead_code)] // only used on Linux, where ROS 2 is available
     pub fn close_screen(&self) {
         let mut state = self.inner.lock().unwrap();
         state.screen = AppScreen::Face;
@@ -114,7 +112,6 @@ impl AppState {
     }
 
     /// Take all pending help results (called by the ROS 2 thread).
-    #[allow(dead_code)] // only used on Linux, where ROS 2 is available
     pub fn take_help_results(&self) -> Vec<HelpResult> {
         std::mem::take(&mut self.inner.lock().unwrap().results)
     }
