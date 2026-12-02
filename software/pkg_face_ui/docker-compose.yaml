@@ -10,10 +10,11 @@ services:
       - /dev:/dev # hwaccel hopefully
       - /tmp/.X11-unix/:/tmp/.X11-unix/
       - ${XAUTHORITY:-/dev/null}:/root/.Xauthority
+      - ./config:/config:ro # config.yaml, change + restart, no rebuild
     environment:
       - DISPLAY=$DISPLAY
     privileged: true
-    restart: no
+    restart: always
     init: true
     command: pib_ui_rs
 #    command: sleep 1d
@@ -22,7 +23,3 @@ networks:
   pib-network:
     external: true
     name: pib-network
-    
-#networks:
-#  pib-network:
-#    driver: bridge

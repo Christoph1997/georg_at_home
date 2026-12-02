@@ -2,15 +2,15 @@
 
 Face display for Georg: draws the pib eyes and shows simple on-screen dialogs.
 
-Runs `pib_ui_rs` (Rust, Bevy + r2r) from [georg_face](https://github.com/Christoph1997/georg_face).
-See that repo for full interface details.
+Runs `pib_ui_rs` (Rust, Bevy + r2r) from [georg_face/](./georg_face/).
+See its [README](./georg_face/README.md) for full interface details.
 
 ## ROS interface
 
 | Name             | Type                                        | Purpose                                              |
 |------------------|---------------------------------------------|------------------------------------------------------|
 | `/face/emotion`  | topic `std_msgs/String`                     | `idle`, `happy`, `sleepy`, `surprised`               |
-| `/face/gaze`     | topic `geometry_msgs/Point`                 | Eye target, `x`/`y` in `-1..1` (camera image)        |
+| `/face_center`   | topic `std_msgs/Float32MultiArray`          | Face position `[x, y, z]` in mm (camera frame), `[0, 0, 0]` = no face |
 | `/face/confirm`  | action `pib_face_interfaces/action/Confirm` | Yes/No question (`0` no, `1` yes, `2` timeout)       |
 | `/face/ask_text` | action `pib_face_interfaces/action/AskText` | On-screen keyboard, returns the typed `text`         |
 
@@ -28,7 +28,29 @@ ros2 action send_goal /face/confirm pib_face_interfaces/action/Confirm "{questio
 ./projectctl.bash up
 ```
 
-The repo is cloned at build time and cached by Docker. To pull new commits from `georg_face`, bump `ENV REBUILD=1` in the [Dockerfile](./Dockerfile).
+The source code lives in [georg_face/](./georg_face/). Changes there are picked up by the next build.
+
+## Config
+
+All tunable values are in [config/config.yaml](./config/config.yaml), each with a short comment:
+
+| Section  | What it sets                                                         |
+|----------|----------------------------------------------------------------------|
+| `camera` | Face position (mm) → eye direction: axis flips, camera offset, sensitivity |
+| `eyes`   | How far and how fast the eyes move, timeout after the face is lost   |
+| `blink`  | Blink length and pause between blinks                                |
+| `idle`   | Drift of the eyes when no face is seen                               |
+
+The folder is mounted into the container (`/config`), so a change only needs a restart, no rebuild:
+
+```bash
+docker restart georg-face_ui-1
+docker logs georg-face_ui-1 | grep config   # "config: loaded /config/config.yaml"
+```
+
+Every value is required. If the file is missing or a value is missing or misspelled, the app
+exits and the log names the problem (the container then keeps restarting until it is fixed).
+For a local `cargo run` without Docker, pass the file: `FACE_CONFIG=../config/config.yaml`.
 
 ## Display
 
