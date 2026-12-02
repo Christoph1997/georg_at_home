@@ -28,19 +28,15 @@ RUN set -o pipefail && \
     /root/.cargo/bin/cargo --version
 ENV PATH=/root/.cargo/bin:$PATH
 
-# change this variable to trick docker cache into rebuilding
-ENV REBUILD=1
-
-# clone directly into ws folder
-WORKDIR /face_ws
-RUN git clone https://github.com/Christoph1997/georg_face.git
-
 # 1. ROS interface package (r2r generates its Rust types from it)
+#    copied separately so it is only rebuilt when the interfaces change
 WORKDIR /face_ws
+COPY georg_face/pib_face_interfaces/ georg_face/pib_face_interfaces/
 RUN source /opt/ros/${ROS_DISTRO}/setup.bash && \
     colcon build --base-paths georg_face/pib_face_interfaces
 
 # 2. Rust app (cache mounts keep crates and build artifacts between rebuilds)
+COPY georg_face/ georg_face/
 WORKDIR /face_ws/georg_face
 RUN --mount=type=cache,target=/root/.cargo/registry \
     --mount=type=cache,target=/root/.cargo/git \
