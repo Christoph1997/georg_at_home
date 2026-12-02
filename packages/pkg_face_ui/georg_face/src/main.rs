@@ -1,4 +1,5 @@
 mod app_state;
+mod config;
 mod confirm_ui;
 mod emotion;
 mod face;
@@ -14,6 +15,9 @@ mod bevy_ui;
 
 fn main() {
     let state = app_state::AppState::new();
+
+    // Load config/config.yaml now, so errors show up in the log right at start.
+    config::get();
 
     // Start ROS 2 only on Linux.
     #[cfg(target_os = "linux")]

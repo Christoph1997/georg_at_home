@@ -4,6 +4,7 @@ use std::time::Instant;
 use bevy::{camera::ScalingMode, prelude::*};
 
 use crate::app_state::AppState;
+use crate::config;
 use crate::emotion::Emotion;
 use crate::screen::{AppScreen, despawn_all};
 
@@ -76,21 +77,14 @@ impl Default for EyeAnimation {
             gaze: Vec2::ZERO,
             pose: pose_for(Emotion::Idle),
             emotion: Emotion::Idle,
-            next_blink: 2.5,
+            next_blink: config::get().blink.interval_min_s,
             blink_t: None,
         }
     }
 }
 
-/// Largest eye shift in canvas units (gaze = ±1, see gaze.rs). On the 1024x600 display
-/// 70/100 units = 56/80 px. Upper limits before the eyes leave the screen:
-/// x: 640 - 289 - 161 = 190, y: 375 - 235 = 140.
-const GAZE_MAX: Vec2 = Vec2::new(150.0, 130.0);
-/// Time constant T (s) of the PT1 filter smoothing the eye movement.
-/// After T the eyes covered 63 % of the way, after 3·T ~95 %. Smaller = faster.
-const GAZE_TIME_CONSTANT: f32 = 0.1;
-/// Without a new face position for this long the eyes go back to idle drifting.
-const GAZE_TIMEOUT: f32 = 2.0;
+// Gaze, blink and idle values come from config/config.yaml (see config.rs).
+// Eye shift limits on the 1024x600 display: x: 640 - 289 - 161 = 190, y: 375 - 235 = 140.
 
 /// Latest person position (normalized -1..1) and when it arrived.
 /// Set from outside the UI (ROS 2 thread in `ros2.rs`, or the mouse on non-Linux).
@@ -107,7 +101,7 @@ pub fn set_gaze(x: f32, y: f32) {
 /// Current target, or None if there is none or it is outdated.
 fn fresh_gaze() -> Option<Vec2> {
     match *GAZE_TARGET.lock().unwrap() {
-        Some((pos, at)) if at.elapsed().as_secs_f32() < GAZE_TIMEOUT => Some(pos),
+        Some((pos, at)) if at.elapsed().as_secs_f32() < config::get().eyes.timeout_s => Some(pos),
         _ => None,
     }
 }
@@ -129,8 +123,6 @@ struct Eye;
 
 #[derive(Component)]
 struct GapBar;
-
-const BLINK_DURATION: f32 = 0.18;
 
 pub struct FacePlugin;
 
@@ -252,6 +244,7 @@ fn animate_eyes(
 ) {
     let dt = time.delta_secs();
     let t = time.elapsed_secs();
+    let cfg = config::get();
 
     // Smooth transition toward the target pose.
     let target = pose_for(anim.emotion);
@@ -262,21 +255,22 @@ fn animate_eyes(
     match anim.blink_t {
         Some(bt) => {
             let bt = bt + dt;
-            anim.blink_t = if bt >= BLINK_DURATION { None } else { Some(bt) };
+            anim.blink_t = if bt >= cfg.blink.duration_s { None } else { Some(bt) };
         }
         None => {
             anim.next_blink -= dt;
             if anim.next_blink <= 0.0 {
                 anim.blink_t = Some(0.0);
-                // Pseudo-random 2.5 - 5.5 s from the clock, no rand dependency.
-                anim.next_blink = 2.5 + ((t * 12.9898).sin() * 43758.5453).fract().abs() * 3.0;
+                // Pseudo-random pause from the clock, no rand dependency.
+                let random = ((t * 12.9898).sin() * 43758.5453).fract().abs();
+                anim.next_blink = cfg.blink.interval_min_s + random * cfg.blink.interval_random_s;
             }
         }
     }
 
     // Triangle wave: 1 -> 0 -> 1 over the blink.
     let blink = match anim.blink_t {
-        Some(bt) => (2.0 * bt / BLINK_DURATION - 1.0).abs(),
+        Some(bt) => (2.0 * bt / cfg.blink.duration_s - 1.0).abs(),
         None => 1.0,
     };
 
@@ -285,11 +279,14 @@ fn animate_eyes(
 
     // Follow the person if a fresh position is known, otherwise drift slightly.
     let wanted = match fresh_gaze() {
-        Some(pos) => pos * GAZE_MAX,
-        None => Vec2::new((t * 0.7).sin() * 12.0, (t * 0.5).cos() * 6.0),
+        Some(pos) => pos * Vec2::new(cfg.eyes.gaze_max_x, cfg.eyes.gaze_max_y),
+        None => Vec2::new(
+            (t * cfg.idle.speed_x).sin() * cfg.idle.amplitude_x,
+            (t * cfg.idle.speed_y).cos() * cfg.idle.amplitude_y,
+        ),
     };
     // PT1 filter, independent of the frame rate.
-    let kg = 1.0 - (-dt / GAZE_TIME_CONSTANT).exp();
+    let kg = 1.0 - (-dt / cfg.eyes.time_constant_s).exp();
     anim.gaze = anim.gaze.lerp(wanted, kg);
     let gaze = anim.gaze;
 

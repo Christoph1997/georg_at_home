@@ -11,27 +11,14 @@
 //! The camera sits in the head, so the position is always relative to where the head
 //! currently points. When the head turns towards the person, `x`/`y` shrink towards 0
 //! and the eyes drift back to the centre on their own: eyes lead, head follows.
+//!
+//! Tunable values are in `config/config.yaml` (section `camera`).
+
+use crate::config::{self, Camera};
 
 /// `true`: use the measured distance `z` (variant A).
 /// `false`: ignore `z` and assume a fixed distance (variant B).
 pub const USE_DISTANCE: bool = true;
-
-/// Eye angle at which the pupils reach the edge of the eye (`GAZE_MAX` in face.rs).
-/// Larger value = calmer eyes, smaller value = eyes hit the edge sooner.
-const MAX_GAZE_ANGLE: f32 = 30.0 * std::f32::consts::PI / 180.0;
-
-/// Distance assumed when no (valid) `z` is available, in mm.
-const ASSUMED_DISTANCE_MM: f32 = 1000.0;
-
-/// Camera position relative to the middle between the two eyes on the display, in mm.
-/// The camera is ~100 mm below the display centre.
-const CAMERA_OFFSET_X_MM: f32 = 0.0;
-const CAMERA_OFFSET_Y_MM: f32 = -100.0;
-
-/// The camera looks forward, the display faces the person: the robot's right is the
-/// viewer's left, so `x` is flipped. `y` keeps its sign.
-const FLIP_X: f32 = -1.0;
-const FLIP_Y: f32 = 1.0;
 
 /// Converts a `/face_center` message into a gaze direction, using the variant selected by
 /// [`USE_DISTANCE`]. Returns `None` for too few values or "no face" (`[0, 0, 0]`).
@@ -39,10 +26,11 @@ pub fn from_face_center(data: &[f32]) -> Option<(f32, f32)> {
     if is_no_face(data) {
         return None; // keep the last target, no jump to the centre
     }
+    let cam = &config::get().camera;
     if USE_DISTANCE {
-        with_distance(data)
+        with_distance(data, cam)
     } else {
-        without_distance(data)
+        without_distance(data, cam)
     }
 }
 
@@ -55,40 +43,45 @@ fn is_no_face(data: &[f32]) -> bool {
 ///
 /// Exact at any distance: a face 200 mm to the side at 0.5 m (~22°) gets a stronger
 /// eye movement than one 200 mm to the side at 3 m (~4°).
-/// The 100 mm camera offset also gets its correct angle (bigger effect up close).
-/// Falls back to [`ASSUMED_DISTANCE_MM`] if `z` is missing or not positive.
-pub fn with_distance(data: &[f32]) -> Option<(f32, f32)> {
+/// The camera offset also gets its correct angle (bigger effect up close).
+/// Falls back to `assumed_distance_mm` if `z` is missing or not positive.
+pub fn with_distance(data: &[f32], cam: &Camera) -> Option<(f32, f32)> {
     let [x, y, ..] = *data else { return None };
     let z = data
         .get(2)
         .copied()
         .filter(|z| *z > 0.0)
-        .unwrap_or(ASSUMED_DISTANCE_MM);
-    Some(to_gaze(x, y, z))
+        .unwrap_or(cam.assumed_distance_mm);
+    Some(to_gaze(x, y, z, cam))
 }
 
-/// Variant B: ignores `z` and always assumes [`ASSUMED_DISTANCE_MM`].
+/// Variant B: ignores `z` and always assumes `assumed_distance_mm`.
 ///
 /// Only correct when the person stands at about that distance. Closer people get too small
 /// an eye movement, people further away too large a one (the eyes then look past them).
-pub fn without_distance(data: &[f32]) -> Option<(f32, f32)> {
+pub fn without_distance(data: &[f32], cam: &Camera) -> Option<(f32, f32)> {
     let [x, y, ..] = *data else { return None };
-    Some(to_gaze(x, y, ASSUMED_DISTANCE_MM))
+    Some(to_gaze(x, y, cam.assumed_distance_mm, cam))
 }
 
 /// Position in the camera frame (mm) -> angle seen from the eyes -> normalized gaze.
-fn to_gaze(x: f32, y: f32, z: f32) -> (f32, f32) {
+fn to_gaze(x: f32, y: f32, z: f32, cam: &Camera) -> (f32, f32) {
     // shift from the camera to the eyes: the camera sits below the eyes, so the
     // face appears lower by the offset when seen from the eyes
-    let x = x + CAMERA_OFFSET_X_MM;
-    let y = y + CAMERA_OFFSET_Y_MM;
+    let x = x + cam.offset_x_mm;
+    let y = y + cam.offset_y_mm;
 
     let yaw = x.atan2(z);
     let pitch = y.atan2(z);
 
+    // The camera looks forward, the display faces the person: the robot's right is
+    // the viewer's left, hence invert_x.
+    let sign = |invert: bool| if invert { -1.0 } else { 1.0 };
+    let max = cam.max_gaze_angle_deg.to_radians();
+
     (
-        FLIP_X * yaw / MAX_GAZE_ANGLE,
-        FLIP_Y * pitch / MAX_GAZE_ANGLE,
+        sign(cam.invert_x) * yaw / max,
+        sign(cam.invert_y) * pitch / max,
     )
 }
 
@@ -100,60 +93,72 @@ mod tests {
         (a - b).abs() < 1e-3
     }
 
+    /// Fixed values, so the tests don't depend on config.yaml.
+    fn cam() -> Camera {
+        Camera {
+            invert_x: true,
+            invert_y: false,
+            offset_x_mm: 0.0,
+            offset_y_mm: -100.0,
+            assumed_distance_mm: 1000.0,
+            max_gaze_angle_deg: 30.0,
+        }
+    }
+
     #[test]
     fn too_few_values_are_ignored() {
-        assert_eq!(with_distance(&[]), None);
-        assert_eq!(with_distance(&[100.0]), None);
-        assert_eq!(without_distance(&[100.0]), None);
+        assert_eq!(with_distance(&[], &cam()), None);
+        assert_eq!(with_distance(&[100.0], &cam()), None);
+        assert_eq!(without_distance(&[100.0], &cam()), None);
     }
 
     #[test]
     fn face_in_front_of_eyes_looks_straight() {
         // face exactly at eye height, i.e. the camera offset above the camera
-        let (gx, gy) = with_distance(&[0.0, -CAMERA_OFFSET_Y_MM, 800.0]).unwrap();
+        let (gx, gy) = with_distance(&[0.0, 100.0, 800.0], &cam()).unwrap();
         assert!(close(gx, 0.0) && close(gy, 0.0));
     }
 
     #[test]
     fn lost_face_is_ignored() {
-        assert_eq!(from_face_center(&[0.0, 0.0, 0.0]), None);
+        assert!(is_no_face(&[0.0, 0.0, 0.0]));
         // a real face straight in front of the camera is still a target
-        assert!(from_face_center(&[0.0, 0.0, 1000.0]).is_some());
+        assert!(!is_no_face(&[0.0, 0.0, 1000.0]));
     }
 
     #[test]
     fn x_is_flipped_y_is_not() {
-        let (gx, gy) = with_distance(&[200.0, 210.0, 1000.0]).unwrap();
+        let (gx, gy) = with_distance(&[200.0, 300.0, 1000.0], &cam()).unwrap();
         assert!(gx < 0.0, "x should be flipped");
         assert!(gy > 0.0, "y should not be flipped");
     }
 
     #[test]
-    fn face_at_30_degrees_reaches_the_edge() {
+    fn face_at_max_angle_reaches_the_edge() {
         let z = 1000.0;
-        let x = z * MAX_GAZE_ANGLE.tan();
-        let (gx, _) = with_distance(&[x, 10.0, z]).unwrap();
+        let x = z * 30f32.to_radians().tan();
+        let (gx, _) = with_distance(&[x, 100.0, z], &cam()).unwrap();
         assert!(close(gx, -1.0));
     }
 
     #[test]
     fn distance_changes_the_angle() {
         // same sideways offset, closer person -> stronger eye movement
-        let (near, _) = with_distance(&[200.0, 10.0, 500.0]).unwrap();
-        let (far, _) = with_distance(&[200.0, 10.0, 3000.0]).unwrap();
+        let (near, _) = with_distance(&[200.0, 100.0, 500.0], &cam()).unwrap();
+        let (far, _) = with_distance(&[200.0, 100.0, 3000.0], &cam()).unwrap();
         assert!(near.abs() > far.abs());
 
         // without distance both give the same value
-        let (near_b, _) = without_distance(&[200.0, 10.0, 500.0]).unwrap();
-        let (far_b, _) = without_distance(&[200.0, 10.0, 3000.0]).unwrap();
+        let (near_b, _) = without_distance(&[200.0, 100.0, 500.0], &cam()).unwrap();
+        let (far_b, _) = without_distance(&[200.0, 100.0, 3000.0], &cam()).unwrap();
         assert!(close(near_b, far_b));
     }
 
     #[test]
     fn missing_or_invalid_z_falls_back() {
-        let a = with_distance(&[200.0, 10.0]).unwrap();
-        let b = with_distance(&[200.0, 10.0, 0.0]).unwrap();
-        let c = without_distance(&[200.0, 10.0, 0.0]).unwrap();
+        let a = with_distance(&[200.0, 100.0], &cam()).unwrap();
+        let b = with_distance(&[200.0, 100.0, 0.0], &cam()).unwrap();
+        let c = without_distance(&[200.0, 100.0, 0.0], &cam()).unwrap();
         assert_eq!(a, c);
         assert_eq!(b, c);
     }
