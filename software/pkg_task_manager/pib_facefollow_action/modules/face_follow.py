@@ -262,7 +262,7 @@ def parse_args(argv=None) -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     p.add_argument("--gain", type=float, default=0.01,
                    help="fraction of the offset corrected per update (0..1)")
-    p.add_argument("--deadband", type=float, default=5.0,
+    p.add_argument("--deadband", type=float, default=10.0,
                    help="ignore offsets smaller than this many degrees")
     p.add_argument("--rate", type=float, default=20.0, help="control loop Hz")
     p.add_argument("--max-age", type=float, default=0.6,
