@@ -7,10 +7,14 @@ use crate::app_state::AppState;
 use crate::emotion::Emotion;
 use crate::screen::{AppScreen, despawn_all};
 
-// Geometry taken from animations/pib-eyes-animated.gif (1000x750 canvas).
-const VIEW_W: f32 = 1000.0;
+// Canvas matching Georg's 7" display (1024x600, aspect 1.707): 1280x750 units,
+// so 1 unit = 0.8 px on that display. Visible area: x = ±640, y = ±375.
+// Eye geometry taken from animations/pib-eyes-animated.gif (1000x750 canvas, same height).
+pub const DISPLAY_W: u32 = 1024;
+pub const DISPLAY_H: u32 = 600;
 const VIEW_H: f32 = 750.0;
-const EYE_OFFSET_X: f32 = 289.0; // eye centres at 211 / 789 of 1000
+const VIEW_W: f32 = VIEW_H * DISPLAY_W as f32 / DISPLAY_H as f32; // 1280
+const EYE_OFFSET_X: f32 = 289.0; // eye centres at 211 / 789 of 1000 in the gif
 const OUTER_HALF_W: f32 = 161.0;
 const OUTER_HALF_H: f32 = 235.0;
 const INNER_HALF_W: f32 = 106.0;
@@ -78,8 +82,10 @@ impl Default for EyeAnimation {
     }
 }
 
-/// Largest eye shift in canvas pixels when the person is at the image edge.
-const GAZE_MAX: Vec2 = Vec2::new(45.0, 70.0);
+/// Largest eye shift in canvas units (gaze = ±1, see gaze.rs). On the 1024x600 display
+/// 70/100 units = 56/80 px. Upper limits before the eyes leave the screen:
+/// x: 640 - 289 - 161 = 190, y: 375 - 235 = 140.
+const GAZE_MAX: Vec2 = Vec2::new(150.0, 130.0);
 /// Smoothing speed (1/s) of the eyes following the target.
 const GAZE_SPEED: f32 = 10.0;
 /// Without a new coordinate for this long the eyes go back to idle drifting.

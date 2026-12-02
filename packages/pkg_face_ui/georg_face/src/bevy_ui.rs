@@ -6,7 +6,7 @@ use bevy::{
 
 use crate::app_state::AppState;
 use crate::confirm_ui::ConfirmUiPlugin;
-use crate::face::{FacePlugin, SharedAppState};
+use crate::face::{DISPLAY_H, DISPLAY_W, FacePlugin, SharedAppState};
 use crate::help_ui::HelpUiPlugin;
 use crate::screen::{AppScreen, ScreenPlugin};
 
@@ -17,6 +17,8 @@ pub fn run(state: AppState) {
                 title: "pib face".into(),
                 // Fill the whole screen without a title bar or border.
                 mode: WindowMode::BorderlessFullscreen(MonitorSelection::Primary),
+                // Size in windowed mode (F11): same as Georg's display, for testing on a laptop.
+                resolution: (DISPLAY_W, DISPLAY_H).into(),
                 ..default()
             }),
             ..default()
