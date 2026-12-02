@@ -421,3 +421,40 @@ pib_gestures.utils.transform - DEBUG - 2026-12-01 17:03:39,653 - limits okay: Tr
 pib_gestures.utils.transform - DEBUG - 2026-12-01 17:03:39,653 - 
 
  
+pib_gestures.utils.transform - DEBUG - 2026-12-01 17:23:03,022 - matrix_side, DH matrix right shoulder horizontal to center:
+[ 1.0  -0.0  -0.0  0.0  ]
+[ 0.0  0.0  1.0  0.0  ]
+[ 0.0  -1.0  0.0  -225.0  ]
+[ 0.0  0.0  0.0  1.0  ]
+
+pib_gestures.utils.transform - DEBUG - 2026-12-01 17:23:03,022 - matrix_arm, DH matrix shoulder environment to shoulder horizontal:
+[ 1.0  -0.0  0.0  0.0  ]
+[ 0.0  0.0  -1.0  0.0  ]
+[ 0.0  1.0  0.0  0.0  ]
+[ 0.0  0.0  0.0  1.0  ]
+
+pib_gestures.utils.transform - DEBUG - 2026-12-01 17:23:03,024 - gesture vector, x = 1000.0, y = -225.0, z = 0.0, length = 1025.0, pointing side: right, pointing mode: wave
+pib_gestures.utils.transform - DEBUG - 2026-12-01 17:23:03,025 - arm joint angles:  [  0.00  12.68   0.00  25.00   0.00   0.00]
+pib_gestures.utils.transform - DEBUG - 2026-12-01 17:23:03,025 - hand joint angles: [-90.00 -90.00 -90.00 -90.00  45.00 -90.00]
+pib_gestures.utils.transform - DEBUG - 2026-12-01 17:23:03,025 - upper arm joint limits for wave: [ 90.00  90.00  45.00  65.00  90.00  45.00]
+pib_gestures.utils.transform - DEBUG - 2026-12-01 17:23:03,025 - using arm joint angles for wave: [  0.00  12.68   0.00  25.00   0.00   0.00]
+pib_gestures.utils.transform - DEBUG - 2026-12-01 17:23:03,025 - lower arm joint limits for wave: [-90.00 -30.00 -45.00 -25.00 -90.00 -45.00]
+pib_gestures.utils.transform - DEBUG - 2026-12-01 17:23:03,025 - distance okay: True, limits okay: True
+pib_gestures.utils.transform - DEBUG - 2026-12-01 17:23:03,025 - 
+
+ 
+pib_gestures.utils.transform - DEBUG - 2026-12-01 17:23:07,545 - matrix_head, DH matrix from neck to center:
+[ 1.0  -0.0  0.0  -8.86  ]
+[ 0.0  1.0  -0.0  -0.0  ]
+[ 0.0  0.0  1.0  -167.5  ]
+[ 0.0  0.0  0.0  1.0  ]
+
+pib_gestures.utils.transform - DEBUG - 2026-12-01 17:23:07,545 - head vector, x = 991.14, y = 0.0, z = -667.5, length = 1194.95, pointing side: none, pointing mode: look
+pib_gestures.utils.transform - DEBUG - 2026-12-01 17:23:07,545 - head joint angles: [  0.00 -33.96]
+pib_gestures.utils.transform - DEBUG - 2026-12-01 17:23:07,545 - upper head joint limits for look: [ 90.00  40.00]
+pib_gestures.utils.transform - DEBUG - 2026-12-01 17:23:07,545 - using head joint angles for look: [  0.00 -33.96]
+pib_gestures.utils.transform - DEBUG - 2026-12-01 17:23:07,545 - lower head joint limits for look: [-90.00 -40.00]
+pib_gestures.utils.transform - DEBUG - 2026-12-01 17:23:07,545 - limits okay: True
+pib_gestures.utils.transform - DEBUG - 2026-12-01 17:23:07,545 - 
+
+ 

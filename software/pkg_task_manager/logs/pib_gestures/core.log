@@ -622,3 +622,100 @@ pib_gestures.core - INFO - 2026-12-01 17:03:47,117 - publishing joint angles
 pib_gestures.core - INFO - 2026-12-01 17:03:47,862 - finished
 
  
+pib_gestures.core - INFO - 2026-12-01 17:23:03,021 - started, running gesture choosing logic
+pib_gestures.core - INFO - 2026-12-01 17:23:03,022 - gesture configuration set, calculating arm vector
+pib_gestures.core - INFO - 2026-12-01 17:23:03,025 - arm vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-01 17:23:03,025 - joint angle calculation finished, checking joint angle and distance limits
+pib_gestures.core - INFO - 2026-12-01 17:23:03,025 - confirmed arm angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-01 17:23:03,025 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-01 17:23:03,025 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-01 17:23:07,452 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-01 17:23:07,545 - started, calculating head vector
+pib_gestures.core - INFO - 2026-12-01 17:23:07,545 - head vector calculation finished, calculating joint angles
+pib_gestures.core - INFO - 2026-12-01 17:23:07,546 - Confirmed head angles are within limits, adjusting joint rotation directions
+pib_gestures.core - INFO - 2026-12-01 17:23:07,546 - adjusting joint rotation directions complete, moving joints
+pib_gestures.core - INFO - 2026-12-01 17:23:07,722 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-01 17:23:07,752 - started, getting arm joint rotation angles
+pib_gestures.core - INFO - 2026-12-01 17:23:07,752 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-01 17:23:08,443 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-01 17:23:08,460 - started, getting arm joint rotation angles
+pib_gestures.core - INFO - 2026-12-01 17:23:08,460 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-01 17:23:08,788 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-01 17:23:13,885 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-01 17:23:13,885 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-01 17:23:14,177 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-01 17:23:14,193 - started, getting arm joint rotation angles
+pib_gestures.core - INFO - 2026-12-01 17:23:14,193 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-01 17:23:14,561 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-01 17:23:14,597 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-01 17:23:14,597 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-01 17:23:14,895 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-01 17:23:14,901 - started, getting arm joint rotation angles
+pib_gestures.core - INFO - 2026-12-01 17:23:14,901 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-01 17:23:15,561 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 06:16:05,738 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 06:16:05,739 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 06:16:06,437 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 06:16:06,446 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 06:16:06,446 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 06:16:06,706 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 06:17:00,830 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 06:17:00,830 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 06:17:01,061 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 06:17:01,134 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 06:17:01,134 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 06:17:01,319 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 06:17:53,291 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 06:17:53,292 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 06:17:53,494 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 06:17:53,596 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 06:17:53,596 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 06:17:53,771 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 06:18:49,364 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 06:18:49,364 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 06:18:49,575 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 06:18:49,669 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 06:18:49,669 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 06:18:49,933 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 06:18:55,710 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 06:18:55,710 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 06:18:55,976 - finished
+
+ 
+pib_gestures.core - INFO - 2026-12-02 06:18:56,018 - started, getting hand joint rotation angles
+pib_gestures.core - INFO - 2026-12-02 06:18:56,018 - publishing joint angles
+pib_gestures.core - INFO - 2026-12-02 06:18:56,239 - finished
+
+ 
