@@ -25,7 +25,7 @@ _projectctl_completion() {
         mapfile -t packages < <(
             compgen -W "$(
                 shopt -s nullglob
-                for dir in software/pkg_*/; do
+                for dir in packages/pkg_*/; do
                     dir=${dir%/}
                     dir=${dir##*/}
                     printf '%s\n' "${dir#pkg_}"

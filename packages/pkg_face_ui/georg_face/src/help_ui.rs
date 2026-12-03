@@ -176,7 +176,7 @@ fn spawn_help_ui(
             root.spawn((
                 TitleText,
                 Text::new(title),
-                TextFont::from_font_size(46.0),
+                TextFont::from_font_size(32.0), // 46
                 TextColor(EYE_COLOR),
             ));
 
@@ -193,7 +193,7 @@ fn spawn_help_ui(
                 children![(
                     InputText,
                     Text::new(""),
-                    TextFont::from_font_size(44.0),
+                    TextFont::from_font_size(32.0), // 44
                     TextColor(Color::WHITE),
                 )],
             ));
@@ -249,7 +249,7 @@ fn spawn_key(
     key.with_children(|k| {
         let mut text = k.spawn((
             Text::new(label),
-            TextFont::from_font_size(30.0),
+            TextFont::from_font_size(24.0), // 30
             TextColor(Color::WHITE),
         ));
         if let Some(c) = letter {

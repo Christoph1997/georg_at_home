@@ -21,6 +21,5 @@ services:
 
 networks:
   pib-network:
-    # use the host network so ROS 2 / DDS discovery reaches nodes outside this bridge
-    name: host
     external: true
+    name: pib-network
